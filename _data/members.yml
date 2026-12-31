@@ -1,12 +1,6 @@
 students:
   - name: 유현민
     course: Ph.D.Student
-  - name: 최재형
-    course: M.S.Student
-  - name: 정태일
-    course: M.S.Student
-  - name: 신주희
-    course: M.S.Student
   - name: 권재빈
     course: M.S.Student
   - name: 임경섭
