@@ -13,6 +13,15 @@ undergraduates:
   - name: 정효정
 
 alumnis:
+  - name: 신주희
+    generation: 25
+    corp: 비즈테크아이
+  - name: 정태일
+    generation: 25
+    corp: LIG아큐버
+  - name: 최재형
+    generation: 25
+    corp: LG CNS
   - name: 권혁선
     generation: 24
     corp: 한화시스템
